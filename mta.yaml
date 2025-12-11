@@ -91,4 +91,4 @@ resources:
     service-plan: app-host
 parameters:
   deploy_mode: html5-repo
-  enable-parallel-deployments: true
+  enable-parallel-deployments: false
